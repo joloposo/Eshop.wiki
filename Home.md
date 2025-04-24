@@ -3,7 +3,7 @@ Welcome to the Eshop wiki!
 Git:
 git rebase main
 git rebase main -i (change pick except first to f)
-git push -f
+git push origin -f
 
 
 Principles:
